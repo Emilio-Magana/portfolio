@@ -39,7 +39,7 @@ export default function Introduction() {
           </p>
           <br />
           <p>
-            For more Information ask Emi Bot!
+            For more Information ask Emi Bot! (he's outta juice atm...)
             <CgArrowsExpandDownRight
               className="mx-2 inline animate-bounce"
               size={20}

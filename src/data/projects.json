@@ -1,6 +1,38 @@
 {
   "projects": [
     {
+      "name": "High Voltage Peripherals",
+      "description": "Capstone Project as part of the Global Formula Racing team at Oregon State University in partnership with DHBW Ravensburg. Contribution lied in the design and update of the cars DC-Link board and Brake System Plausibility Device as part of the ePowertrainsub-team for FS and FSAE 2021 ruleset. The team went on to win and place within top 6 at several competitions across the US and Europe.",
+      "image": "/GFR-logo.png",
+      "tags": ["Eagle CAD", "LTspice", "Digital Logic Design"],
+      "links": [
+        {
+          "name": "Website",
+          "href": "https://www.global-formula-racing.com/en/",
+          "size": "xsmall"
+        }
+      ]
+    },
+    {
+      "name": "Portfolio",
+      "description": "Website designed using Next.js to self-introduce and be a root to all socials and future projects. Developed a RAG Chatbot using OpenAI as its model provider, Astra DB for embeddings, and Upstash Redis for caching.",
+      "image": "/homepageDark.png",
+      "imageAlt": "/homepageLight.png",
+      "tags": ["TypeScript", "ReactJs", "Redis", "NextJs", "OpenAi"],
+      "links": [
+        {
+          "name": "Source",
+          "href": "https://github.com/Emilio-Magana/portfolio",
+          "size": "xsmall"
+        },
+        {
+          "name": "Website",
+          "href": "https://www.magemi.dev/",
+          "size": "xsmall"
+        }
+      ]
+    },
+    {
       "name": "yourGuide",
       "description": "A Tour Booking wesbite, giving users the ability to book tours from all over the world.",
       "image": "/toursPageDark.png",
@@ -27,25 +59,6 @@
       ]
     },
     {
-      "name": "Portfolio",
-      "description": "Website designed using Next.js to self-introduce and be a root to all socials and future projects. Developed a RAG Chatbot using OpenAI as its model provider, Astra DB for embeddings, and Upstash Redis for caching.",
-      "image": "/homepageDark.png",
-      "imageAlt": "/homepageLight.png",
-      "tags": ["TypeScript", "ReactJs", "Redis", "NextJs", "OpenAi"],
-      "links": [
-        {
-          "name": "Source",
-          "href": "https://github.com/Emilio-Magana/portfolio",
-          "size": "xsmall"
-        },
-        {
-          "name": "Website",
-          "href": "https://www.magemi.dev/",
-          "size": "xsmall"
-        }
-      ]
-    },
-    {
       "name": "yourGetAway",
       "description": "Booking Website that acts as an AirBnb clone, with user authentication, and all data regarding: guests, bookings, lodgings, and authenticated users stored using Supabase",
       "image": "/wildOasisDarkSnippet.png",
@@ -67,19 +80,6 @@
         {
           "name": "Website",
           "href": "https://yourgetaway.netlify.app/login",
-          "size": "xsmall"
-        }
-      ]
-    },
-    {
-      "name": "High Voltage Peripherals",
-      "description": "Capstone Project was done with the Global Formula Racing (GFR) Team at Oregon State University, a International Formula Student team in conjunction with DHBW Ravensburg, as part of the ePowertrain sub-team. Designed and Functionally tested the Direct Current Link (DCL) and Brake System Plausibility Device (BSPD) for both FS and FSAE 2021 Competitions.",
-      "image": "/GFR-logo.png",
-      "tags": ["Eagle CAD", "LTspice", "Digital Logic Design"],
-      "links": [
-        {
-          "name": "Website",
-          "href": "https://www.global-formula-racing.com/en/",
           "size": "xsmall"
         }
       ]

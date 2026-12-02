@@ -7,11 +7,7 @@
       "logo": "./OSU-logo.png",
       "start": "Sep 2017",
       "end": "June 2021",
-      "description": [
-        "USA-GPA: 3.52/4.0, DE-GPA: 1.63 (Gut).",
-        "Graduated with a Minor in Computer Science.",
-        "Related Coursework: Digital Logic Design, VLSI, CMOS, Computer Architecture, Data Structures."
-      ]
+      "description": ["Minor in Computer Science."]
     }
   ]
 }

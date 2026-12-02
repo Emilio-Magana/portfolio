@@ -1,6 +1,17 @@
 {
   "career": [
     {
+      "title": "Climbing Coach",
+      "logo": "./profile_pic.png",
+      "start": "June 2024",
+      "end": "Present",
+      "description": [
+        "Specializing in strength and conditioning.",
+        "Adaptive coaching based on students background and physiology.",
+        "Prioritizing giving students a better understanding of the intention behind every movement."
+      ]
+    },
+    {
       "name": "Lattice Semiconductor",
       "href": "https://www.latticesemi.com/",
       "title": "Product Engineer",
@@ -8,10 +19,10 @@
       "start": "Oct 2021",
       "end": "Jan 2024",
       "description": [
-        "Led validation and characterization of FPGA IP (I/O interfaces, PLLs, Oscillators) ensuring compliance with design specifications.",
-        "Wrote comprehensive technical documentation for validation and characterization methodologies.",
-        "Developed behavioral code using Verilog for which to validate IP.",
+        "Led validation and characterization of FPGA IP (HPIO, WRIO, PLLs, Oscillators) ensuring compliance with design specifications.",
         "Managed end-to-end bench operations from initial bring-up to full automatization using Python, ensuring reliability.",
+        "Wrote comprehensive technical documentation for validation and characterization methodologies.",
+        "Developed testbenches using Verilog for which to characterize IP .",
         "Created data visualizations comparing specification targets against performance metrics using R, informing product decisions.",
         "Collaborated with cross-functional teams (sales, engineering, customers) to resolve technical issues via JIRA, translating complex technical concepts for diverse audiences."
       ]

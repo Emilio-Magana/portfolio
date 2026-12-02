@@ -19,8 +19,8 @@ const project = z.object({
   links: z.array(social),
 });
 const experience = z.object({
-  name: z.string(),
-  href: z.string(),
+  name: z.string().optional(),
+  href: z.string().optional(),
   title: z.string(),
   logo: z.string(),
   start: z.string(),
